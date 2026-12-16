@@ -7,19 +7,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Request Log</title>
         <sparkle:bundleIdentifier>local.requestlog.RequestLog</sparkle:bundleIdentifier>
         <item>
+            <title>0.9.1</title>
+            <pubDate>Wed, 16 Dec 2026 10:59:56 -0500</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Changes are kept and saved later when the server has trouble, not only when you're offline.
+- A comment you haven't sent is still there when you come back to the request.
+- Undo works after marking a request delivered.
+- Teams with more than 1,000 requests see all of them.
+- The SQL editor blocks more statements that could change data, and shows exact decimals.
+- Charts of hourly data keep the time of day.
+- Excel files open cleanly when a cell holds very long text, and say when text was shortened.
+- The app no longer keeps copies of your team's data in its cache folder.
+]]></description>
+            <enclosure url="https://davenee12.github.io/request-log-updates/Request-Log-0.9.1.dmg" length="6206897" type="application/octet-stream" sparkle:edSignature="EDMCEK+nzPptot/i8asviy3Lr35+8b8FDRbCHm5hxTUV6Yw4GkzxHgGRNdVsJ7v80eFiFHZGyUdkp+/GlVKIBg=="/>
+        </item>
+        <item>
             <title>0.9.0</title>
             <pubDate>Wed, 16 Dec 2026 00:31:37 +0000</pubDate>
             <sparkle:version>13</sparkle:version>
             <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- People who send a request through your form now get a private page to follow it, answer questions and pick up the result.
-- Write to the requester from Comments. Asking a question puts the request on hold until they answer.
-- Choose which files the requester can download. Files of confidential requests never appear on their page.
-- Deliver can put the result on the requester's page, with a note.
-- Any request can have a page: make one, copy a new link or turn it off in Details.
-- The request form has a new look, takes files and offers your team's request types.
-]]></description>
             <enclosure url="https://davenee12.github.io/request-log-updates/Request-Log-0.9.0.dmg" length="6153313" type="application/octet-stream" sparkle:edSignature="NABLY02lOSNBVtzmGcCMUyWNeZ/xMNC8VoZfBM1yDwIGvYYkZ8CQjVqW+36DmX6d5aA5NJ9ZqKOE37xAxCsoAw=="/>
         </item>
         <item>
@@ -34,6 +45,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: HgSWioq1A2Xn3vZGThERSlKziP8BslMsImu5KeAWzMGj0ZUred8+Jrga48SVjiCvjdnWsXkPoyAj/vt6+3NGBg==
-length: 2512
+edSignature: F9BePOJAyVzm1m9/HSwT7nAj+eC2RXlM58VBY3TK3TjK+VeOn7H8QNwH/vNPJ1V54Pe7sA/ZP7O1oS1h8Qe4Bw==
+length: 3192
 -->
