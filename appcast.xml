@@ -1,9 +1,27 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Request Log</title>
         <sparkle:bundleIdentifier>local.requestlog.RequestLog</sparkle:bundleIdentifier>
+        <item>
+            <title>0.9.0</title>
+            <pubDate>Wed, 16 Dec 2026 00:31:37 +0000</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- People who send a request through your form now get a private page to follow it, answer questions and pick up the result.
+- Write to the requester from Comments. Asking a question puts the request on hold until they answer.
+- Choose which files the requester can download. Files of confidential requests never appear on their page.
+- Deliver can put the result on the requester's page, with a note.
+- Any request can have a page: make one, copy a new link or turn it off in Details.
+- The request form has a new look, takes files and offers your team's request types.
+]]></description>
+            <enclosure url="https://davenee12.github.io/request-log-updates/Request-Log-0.9.0.dmg" length="6153313" type="application/octet-stream" sparkle:edSignature="NABLY02lOSNBVtzmGcCMUyWNeZ/xMNC8VoZfBM1yDwIGvYYkZ8CQjVqW+36DmX6d5aA5NJ9ZqKOE37xAxCsoAw=="/>
+        </item>
         <item>
             <title>0.8.1</title>
             <pubDate>Tue, 15 Dec 2026 23:53:44 +0000</pubDate>
@@ -11,13 +29,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Request Log now updates itself. An "Update available" button appears in the sidebar when there is a new version.
-- Settings, About can check for updates and install them automatically.
-]]></description>
-            <enclosure url="https://davenee12.github.io/request-log-updates/Request-Log-0.8.1.dmg" length="6079515" type="application/octet-stream" sparkle:edSignature="SR5Z8FweQTmQiuv/zrTwusPV2fWDCpNnrZXSJJfQWIK0Zpe+N2TdBwVKEAgTa5f1/Omlk0Zy6f+uDnNQp4CBDg=="></enclosure>
+            <enclosure url="https://davenee12.github.io/request-log-updates/Request-Log-0.8.1.dmg" length="6079515" type="application/octet-stream" sparkle:edSignature="SR5Z8FweQTmQiuv/zrTwusPV2fWDCpNnrZXSJJfQWIK0Zpe+N2TdBwVKEAgTa5f1/Omlk0Zy6f+uDnNQp4CBDg=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: qE3T8owR4WFGzUXndx3Jcxc20vUJ0N9AegGOZWJBWonKqedG2R20PbgxYcqONAIijup+EZSBf19jA4/WxWerCQ==
-length: 1467
+</rss>
+<!-- sparkle-signatures:
+edSignature: HgSWioq1A2Xn3vZGThERSlKziP8BslMsImu5KeAWzMGj0ZUred8+Jrga48SVjiCvjdnWsXkPoyAj/vt6+3NGBg==
+length: 2512
 -->
